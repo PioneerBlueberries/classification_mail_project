@@ -1,0 +1,662 @@
+[
+  {
+    "project_id": "P01",
+    "name": "Furnace Ledger",
+    "client": "Alder Glass",
+    "reference": "WO-9380",
+    "workstream": "migration",
+    "brief": "Move furnace maintenance postings into a shared ledger while preserving job-level history.",
+    "deliverable": "signed furnace-ledger opening balance",
+    "focus": "kiln service jobs",
+    "consultants": [
+      "alex.ward@elmstudio.example",
+      "mina.patel@elmstudio.example"
+    ],
+    "client_contacts": [
+      "taylor.blake@alderglass.example",
+      "jules.brooks@alderglass.example"
+    ],
+    "sites": [
+      "North Yard",
+      "East Annex"
+    ]
+  },
+  {
+    "project_id": "P02",
+    "name": "North Dock",
+    "client": "Alder Glass",
+    "reference": "WO-2663",
+    "workstream": "stock",
+    "brief": "Reconcile returnable glass racks at the northern dispatch dock.",
+    "deliverable": "rack reconciliation register",
+    "focus": "empty glass racks",
+    "consultants": [
+      "mina.patel@elmstudio.example",
+      "erin.shaw@elmstudio.example"
+    ],
+    "client_contacts": [
+      "taylor.blake@alderglass.example",
+      "casey.hart@alderglass.example"
+    ],
+    "sites": [
+      "East Annex",
+      "West Hall"
+    ]
+  },
+  {
+    "project_id": "P03",
+    "name": "Clear Horizon",
+    "client": "Alder Glass",
+    "reference": "WO-1101",
+    "workstream": "budget",
+    "brief": "Reforecast the operating plan as the energy mix of the furnaces changes.",
+    "deliverable": "revised furnace operating plan",
+    "focus": "gas and electricity assumptions",
+    "consultants": [
+      "erin.shaw@elmstudio.example",
+      "theo.price@elmstudio.example"
+    ],
+    "client_contacts": [
+      "taylor.blake@alderglass.example",
+      "morgan.kent@alderglass.example"
+    ],
+    "sites": [
+      "West Hall",
+      "Central Office"
+    ]
+  },
+  {
+    "project_id": "P04",
+    "name": "Glasshouse",
+    "client": "Alder Glass",
+    "reference": "WO-3204",
+    "workstream": "reporting",
+    "brief": "Give plant controllers a consistent weekly view of scrap losses.",
+    "deliverable": "scrap variance dashboard",
+    "focus": "cullet and breakage",
+    "consultants": [
+      "theo.price@elmstudio.example",
+      "nia.lane@elmstudio.example"
+    ],
+    "client_contacts": [
+      "taylor.blake@alderglass.example",
+      "jules.brooks@alderglass.example"
+    ],
+    "sites": [
+      "Central Office",
+      "Riverside"
+    ]
+  },
+  {
+    "project_id": "P05",
+    "name": "Kiln Window",
+    "client": "Alder Glass",
+    "reference": "WO-9221",
+    "workstream": "assets",
+    "brief": "Coordinate inspections during the planned furnace shutdown.",
+    "deliverable": "approved shutdown inspection plan",
+    "focus": "burner inspections",
+    "consultants": [
+      "nia.lane@elmstudio.example",
+      "sam.reed@elmstudio.example"
+    ],
+    "client_contacts": [
+      "taylor.blake@alderglass.example",
+      "casey.hart@alderglass.example"
+    ],
+    "sites": [
+      "Riverside",
+      "North Yard"
+    ]
+  },
+  {
+    "project_id": "P06",
+    "name": "Cold Ledger",
+    "client": "Birchline Foods",
+    "reference": "WO-8004",
+    "workstream": "migration",
+    "brief": "Bring chilled distribution journals into the group ledger.",
+    "deliverable": "cold-chain journal reconciliation",
+    "focus": "refrigerated delivery journals",
+    "consultants": [
+      "mina.patel@elmstudio.example",
+      "erin.shaw@elmstudio.example"
+    ],
+    "client_contacts": [
+      "jules.brooks@birchlinefoods.example",
+      "casey.hart@birchlinefoods.example"
+    ],
+    "sites": [
+      "North Yard",
+      "West Hall"
+    ]
+  },
+  {
+    "project_id": "P07",
+    "name": "Fresh Count",
+    "client": "Birchline Foods",
+    "reference": "WO-1525",
+    "workstream": "stock",
+    "brief": "Reconcile shelf-life adjustments with physical stock in chilled rooms.",
+    "deliverable": "perishable stock variance log",
+    "focus": "short-dated cases",
+    "consultants": [
+      "erin.shaw@elmstudio.example",
+      "theo.price@elmstudio.example"
+    ],
+    "client_contacts": [
+      "jules.brooks@birchlinefoods.example",
+      "morgan.kent@birchlinefoods.example"
+    ],
+    "sites": [
+      "East Annex",
+      "Central Office"
+    ]
+  },
+  {
+    "project_id": "P08",
+    "name": "Orchard Gate",
+    "client": "Birchline Foods",
+    "reference": "WO-2289",
+    "workstream": "buying",
+    "brief": "Set approval limits for purchases of seasonal fruit.",
+    "deliverable": "seasonal produce approval matrix",
+    "focus": "fruit grower orders",
+    "consultants": [
+      "theo.price@elmstudio.example",
+      "nia.lane@elmstudio.example"
+    ],
+    "client_contacts": [
+      "jules.brooks@birchlinefoods.example",
+      "drew.page@birchlinefoods.example"
+    ],
+    "sites": [
+      "West Hall",
+      "Riverside"
+    ]
+  },
+  {
+    "project_id": "P09",
+    "name": "Market Basket",
+    "client": "Birchline Foods",
+    "reference": "WO-1030",
+    "workstream": "billing",
+    "brief": "Reconcile promotional rebates on retail invoices.",
+    "deliverable": "approved retail rebate adjustments",
+    "focus": "supermarket rebates",
+    "consultants": [
+      "nia.lane@elmstudio.example",
+      "sam.reed@elmstudio.example"
+    ],
+    "client_contacts": [
+      "jules.brooks@birchlinefoods.example",
+      "casey.hart@birchlinefoods.example"
+    ],
+    "sites": [
+      "Central Office",
+      "North Yard"
+    ]
+  },
+  {
+    "project_id": "P10",
+    "name": "Cold Front",
+    "client": "Birchline Foods",
+    "reference": "WO-5576",
+    "workstream": "forecast",
+    "brief": "Plan weekly cash needs through the seasonal buying peak.",
+    "deliverable": "seasonal liquidity forecast",
+    "focus": "grower settlement dates",
+    "consultants": [
+      "sam.reed@elmstudio.example",
+      "leah.bell@elmstudio.example"
+    ],
+    "client_contacts": [
+      "jules.brooks@birchlinefoods.example",
+      "morgan.kent@birchlinefoods.example"
+    ],
+    "sites": [
+      "Riverside",
+      "East Annex"
+    ]
+  },
+  {
+    "project_id": "P11",
+    "name": "Platform Close",
+    "client": "Bracken Transit",
+    "reference": "WO-3358",
+    "workstream": "close",
+    "brief": "Shorten the close for station maintenance cost centres.",
+    "deliverable": "station close checklist",
+    "focus": "station accruals",
+    "consultants": [
+      "erin.shaw@elmstudio.example",
+      "theo.price@elmstudio.example"
+    ],
+    "client_contacts": [
+      "casey.hart@brackentransit.example",
+      "morgan.kent@brackentransit.example"
+    ],
+    "sites": [
+      "North Yard",
+      "Central Office"
+    ]
+  },
+  {
+    "project_id": "P12",
+    "name": "Route Atlas",
+    "client": "Bracken Transit",
+    "reference": "WO-3574",
+    "workstream": "reporting",
+    "brief": "Publish a margin view by route for operations managers.",
+    "deliverable": "route margin pack",
+    "focus": "route profitability",
+    "consultants": [
+      "theo.price@elmstudio.example",
+      "nia.lane@elmstudio.example"
+    ],
+    "client_contacts": [
+      "casey.hart@brackentransit.example",
+      "drew.page@brackentransit.example"
+    ],
+    "sites": [
+      "East Annex",
+      "Riverside"
+    ]
+  },
+  {
+    "project_id": "P13",
+    "name": "Fleet Window",
+    "client": "Bracken Transit",
+    "reference": "WO-6984",
+    "workstream": "assets",
+    "brief": "Reschedule workshop inspections to keep vehicles in service.",
+    "deliverable": "fleet inspection calendar",
+    "focus": "brake inspections",
+    "consultants": [
+      "nia.lane@elmstudio.example",
+      "sam.reed@elmstudio.example"
+    ],
+    "client_contacts": [
+      "casey.hart@brackentransit.example",
+      "ash.riley@brackentransit.example"
+    ],
+    "sites": [
+      "West Hall",
+      "North Yard"
+    ]
+  },
+  {
+    "project_id": "P14",
+    "name": "Fare Bridge",
+    "client": "Bracken Transit",
+    "reference": "WO-5323",
+    "workstream": "billing",
+    "brief": "Match travel card settlements to passenger billing records.",
+    "deliverable": "fare clearing reconciliation",
+    "focus": "travel card settlements",
+    "consultants": [
+      "sam.reed@elmstudio.example",
+      "leah.bell@elmstudio.example"
+    ],
+    "client_contacts": [
+      "casey.hart@brackentransit.example",
+      "morgan.kent@brackentransit.example"
+    ],
+    "sites": [
+      "Central Office",
+      "East Annex"
+    ]
+  },
+  {
+    "project_id": "P15",
+    "name": "Signal North",
+    "client": "Bracken Transit",
+    "reference": "WO-7554",
+    "workstream": "budget",
+    "brief": "Budget peak-hour staffing under the new operating timetable.",
+    "deliverable": "peak timetable staffing budget",
+    "focus": "relief driver hours",
+    "consultants": [
+      "leah.bell@elmstudio.example",
+      "max.chen@elmstudio.example"
+    ],
+    "client_contacts": [
+      "casey.hart@brackentransit.example",
+      "drew.page@brackentransit.example"
+    ],
+    "sites": [
+      "Riverside",
+      "West Hall"
+    ]
+  },
+  {
+    "project_id": "P16",
+    "name": "Forge Book",
+    "client": "Cinder Works",
+    "reference": "WO-2500",
+    "workstream": "close",
+    "brief": "Reconcile subcontract machining accruals before month end.",
+    "deliverable": "machining close file",
+    "focus": "machining accruals",
+    "consultants": [
+      "theo.price@elmstudio.example",
+      "nia.lane@elmstudio.example"
+    ],
+    "client_contacts": [
+      "morgan.kent@cinderworks.example",
+      "drew.page@cinderworks.example"
+    ],
+    "sites": [
+      "North Yard",
+      "Riverside"
+    ]
+  },
+  {
+    "project_id": "P17",
+    "name": "Copper Gate",
+    "client": "Cinder Works",
+    "reference": "WO-5041",
+    "workstream": "buying",
+    "brief": "Introduce dual approval for metal purchases above local limits.",
+    "deliverable": "metal purchasing delegation table",
+    "focus": "copper coil orders",
+    "consultants": [
+      "nia.lane@elmstudio.example",
+      "sam.reed@elmstudio.example"
+    ],
+    "client_contacts": [
+      "morgan.kent@cinderworks.example",
+      "ash.riley@cinderworks.example"
+    ],
+    "sites": [
+      "East Annex",
+      "North Yard"
+    ]
+  },
+  {
+    "project_id": "P18",
+    "name": "Foundry Flow",
+    "client": "Cinder Works",
+    "reference": "WO-4441",
+    "workstream": "forecast",
+    "brief": "Track weekly liquidity around large deposits for new presses.",
+    "deliverable": "press deposit cash schedule",
+    "focus": "press deposits",
+    "consultants": [
+      "sam.reed@elmstudio.example",
+      "leah.bell@elmstudio.example"
+    ],
+    "client_contacts": [
+      "morgan.kent@cinderworks.example",
+      "taylor.blake@cinderworks.example"
+    ],
+    "sites": [
+      "West Hall",
+      "East Annex"
+    ]
+  },
+  {
+    "project_id": "P19",
+    "name": "Press Watch",
+    "client": "Cinder Works",
+    "reference": "WO-9625",
+    "workstream": "assets",
+    "brief": "Schedule press inspections across the tooling workshops.",
+    "deliverable": "press inspection register",
+    "focus": "hydraulic safety checks",
+    "consultants": [
+      "leah.bell@elmstudio.example",
+      "max.chen@elmstudio.example"
+    ],
+    "client_contacts": [
+      "morgan.kent@cinderworks.example",
+      "drew.page@cinderworks.example"
+    ],
+    "sites": [
+      "Central Office",
+      "West Hall"
+    ]
+  },
+  {
+    "project_id": "P20",
+    "name": "Die Library",
+    "client": "Cinder Works",
+    "reference": "WO-9902",
+    "workstream": "stock",
+    "brief": "Trace movements of shared tools between machining cells.",
+    "deliverable": "tool location register",
+    "focus": "forming dies",
+    "consultants": [
+      "max.chen@elmstudio.example",
+      "rory.ford@elmstudio.example"
+    ],
+    "client_contacts": [
+      "morgan.kent@cinderworks.example",
+      "ash.riley@cinderworks.example"
+    ],
+    "sites": [
+      "Riverside",
+      "Central Office"
+    ]
+  },
+  {
+    "project_id": "P21",
+    "name": "Ward Book",
+    "client": "Larkspur Health",
+    "reference": "WO-7873",
+    "workstream": "migration",
+    "brief": "Move clinic cost-centre history into a shared chart of accounts.",
+    "deliverable": "clinic ledger migration sign-off",
+    "focus": "clinic cost centres",
+    "consultants": [
+      "nia.lane@elmstudio.example",
+      "sam.reed@elmstudio.example"
+    ],
+    "client_contacts": [
+      "drew.page@larkspurhealth.example",
+      "ash.riley@larkspurhealth.example"
+    ],
+    "sites": [
+      "North Yard",
+      "West Hall"
+    ]
+  },
+  {
+    "project_id": "P22",
+    "name": "Clinic Lens",
+    "client": "Larkspur Health",
+    "reference": "WO-5586",
+    "workstream": "reporting",
+    "brief": "Align appointment activity definitions across outpatient clinics.",
+    "deliverable": "outpatient activity dashboard",
+    "focus": "follow-up appointments",
+    "consultants": [
+      "sam.reed@elmstudio.example",
+      "leah.bell@elmstudio.example"
+    ],
+    "client_contacts": [
+      "drew.page@larkspurhealth.example",
+      "taylor.blake@larkspurhealth.example"
+    ],
+    "sites": [
+      "East Annex",
+      "Central Office"
+    ]
+  },
+  {
+    "project_id": "P23",
+    "name": "Supply Bridge",
+    "client": "Larkspur Health",
+    "reference": "WO-4660",
+    "workstream": "buying",
+    "brief": "Route urgent medical supply orders through the proper approver.",
+    "deliverable": "urgent supply authorisation table",
+    "focus": "sterile supply requests",
+    "consultants": [
+      "leah.bell@elmstudio.example",
+      "max.chen@elmstudio.example"
+    ],
+    "client_contacts": [
+      "drew.page@larkspurhealth.example",
+      "jules.brooks@larkspurhealth.example"
+    ],
+    "sites": [
+      "West Hall",
+      "Riverside"
+    ]
+  },
+  {
+    "project_id": "P24",
+    "name": "Payer Review",
+    "client": "Larkspur Health",
+    "reference": "WO-8360",
+    "workstream": "billing",
+    "brief": "Trace disputed outpatient claims back to payer contracts.",
+    "deliverable": "payer dispute register",
+    "focus": "outpatient claim denials",
+    "consultants": [
+      "max.chen@elmstudio.example",
+      "rory.ford@elmstudio.example"
+    ],
+    "client_contacts": [
+      "drew.page@larkspurhealth.example",
+      "ash.riley@larkspurhealth.example"
+    ],
+    "sites": [
+      "Central Office",
+      "North Yard"
+    ]
+  },
+  {
+    "project_id": "P25",
+    "name": "Cover Plan",
+    "client": "Larkspur Health",
+    "reference": "WO-8519",
+    "workstream": "budget",
+    "brief": "Model the financial effect of temporary nursing cover.",
+    "deliverable": "nursing cover scenario pack",
+    "focus": "agency nurse shifts",
+    "consultants": [
+      "rory.ford@elmstudio.example",
+      "ava.wells@elmstudio.example"
+    ],
+    "client_contacts": [
+      "drew.page@larkspurhealth.example",
+      "taylor.blake@larkspurhealth.example"
+    ],
+    "sites": [
+      "Riverside",
+      "East Annex"
+    ]
+  },
+  {
+    "project_id": "P26",
+    "name": "Tide Table",
+    "client": "Willow Harbour",
+    "reference": "WO-3100",
+    "workstream": "forecast",
+    "brief": "Forecast cash around irregular vessel arrivals and berth deposits.",
+    "deliverable": "rolling berth cash forecast",
+    "focus": "berth deposits",
+    "consultants": [
+      "sam.reed@elmstudio.example",
+      "leah.bell@elmstudio.example"
+    ],
+    "client_contacts": [
+      "ash.riley@willowharbour.example",
+      "taylor.blake@willowharbour.example"
+    ],
+    "sites": [
+      "North Yard",
+      "East Annex"
+    ]
+  },
+  {
+    "project_id": "P27",
+    "name": "Port Close",
+    "client": "Willow Harbour",
+    "reference": "WO-7611",
+    "workstream": "close",
+    "brief": "Document outstanding service accruals at the end of each month.",
+    "deliverable": "harbour service close pack",
+    "focus": "pilotage accruals",
+    "consultants": [
+      "leah.bell@elmstudio.example",
+      "max.chen@elmstudio.example"
+    ],
+    "client_contacts": [
+      "ash.riley@willowharbour.example",
+      "jules.brooks@willowharbour.example"
+    ],
+    "sites": [
+      "East Annex",
+      "West Hall"
+    ]
+  },
+  {
+    "project_id": "P28",
+    "name": "Quay View",
+    "client": "Willow Harbour",
+    "reference": "WO-8048",
+    "workstream": "reporting",
+    "brief": "Measure berth occupancy consistently across harbour terminals.",
+    "deliverable": "terminal occupancy report",
+    "focus": "overnight berth usage",
+    "consultants": [
+      "max.chen@elmstudio.example",
+      "rory.ford@elmstudio.example"
+    ],
+    "client_contacts": [
+      "ash.riley@willowharbour.example",
+      "casey.hart@willowharbour.example"
+    ],
+    "sites": [
+      "West Hall",
+      "Central Office"
+    ]
+  },
+  {
+    "project_id": "P29",
+    "name": "Dock Ledger",
+    "client": "Willow Harbour",
+    "reference": "WO-8059",
+    "workstream": "migration",
+    "brief": "Migrate dockside service journals onto the terminal ledger.",
+    "deliverable": "terminal journal tie-out",
+    "focus": "dockside service postings",
+    "consultants": [
+      "rory.ford@elmstudio.example",
+      "ava.wells@elmstudio.example"
+    ],
+    "client_contacts": [
+      "ash.riley@willowharbour.example",
+      "taylor.blake@willowharbour.example"
+    ],
+    "sites": [
+      "Central Office",
+      "Riverside"
+    ]
+  },
+  {
+    "project_id": "P30",
+    "name": "Crane Window",
+    "client": "Willow Harbour",
+    "reference": "WO-7132",
+    "workstream": "assets",
+    "brief": "Plan mandatory crane inspections without blocking vessel arrivals.",
+    "deliverable": "quay crane inspection schedule",
+    "focus": "load tests",
+    "consultants": [
+      "ava.wells@elmstudio.example",
+      "jo.ross@elmstudio.example"
+    ],
+    "client_contacts": [
+      "ash.riley@willowharbour.example",
+      "jules.brooks@willowharbour.example"
+    ],
+    "sites": [
+      "Riverside",
+      "North Yard"
+    ]
+  }
+]
