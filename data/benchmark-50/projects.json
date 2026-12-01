@@ -1,0 +1,1102 @@
+[
+  {
+    "project_id": "N01",
+    "name": "Pocket Shelves",
+    "client": "Wrenwick Libraries",
+    "reference": "BR-852-11",
+    "workstream": "scheduling",
+    "brief": "Offer rotating large-print titles at neighbourhood collection points.",
+    "deliverable": "large-print rotation calendar",
+    "focus": "satellite book crates",
+    "consultants": [
+      "anika.corbett@maplefield.example",
+      "bruno.finlay@maplefield.example"
+    ],
+    "client_contacts": [
+      "anika.corbett@wrenwick.example",
+      "bruno.dorsey@wrenwick.example"
+    ],
+    "sites": [
+      "Calder Reading Room",
+      "Mill Street Annex"
+    ]
+  },
+  {
+    "project_id": "N02",
+    "name": "Tape Window",
+    "client": "Wrenwick Libraries",
+    "reference": "BR-154-12",
+    "workstream": "records management",
+    "brief": "Preserve spoken interviews and make them searchable by subject.",
+    "deliverable": "oral-history listening index",
+    "focus": "interview timestamps",
+    "consultants": [
+      "bruno.finlay@maplefield.example",
+      "cleo.ibarra@maplefield.example"
+    ],
+    "client_contacts": [
+      "bruno.dorsey@wrenwick.example",
+      "cleo.ellis@wrenwick.example"
+    ],
+    "sites": [
+      "Mill Street Annex",
+      "Holloway Branch"
+    ]
+  },
+  {
+    "project_id": "N03",
+    "name": "Quiet Landing",
+    "client": "Wrenwick Libraries",
+    "reference": "BR-768-13",
+    "workstream": "scheduling",
+    "brief": "Redesign group visits so the library keeps a quiet hour for readers.",
+    "deliverable": "school arrival rota",
+    "focus": "class visit bookings",
+    "consultants": [
+      "cleo.ibarra@maplefield.example",
+      "dario.larsen@maplefield.example"
+    ],
+    "client_contacts": [
+      "cleo.ellis@wrenwick.example",
+      "dario.finlay@wrenwick.example"
+    ],
+    "sites": [
+      "Holloway Branch",
+      "Calder Reading Room"
+    ]
+  },
+  {
+    "project_id": "N04",
+    "name": "Borrowed Brushes",
+    "client": "Wrenwick Libraries",
+    "reference": "BR-922-14",
+    "workstream": "service design",
+    "brief": "Pilot a library lending service for art materials.",
+    "deliverable": "art kit return checklist",
+    "focus": "watercolour lending kits",
+    "consultants": [
+      "dario.larsen@maplefield.example",
+      "eleni.oram@maplefield.example"
+    ],
+    "client_contacts": [
+      "dario.finlay@wrenwick.example",
+      "eleni.glover@wrenwick.example"
+    ],
+    "sites": [
+      "Calder Reading Room",
+      "Mill Street Annex"
+    ]
+  },
+  {
+    "project_id": "N05",
+    "name": "Night Hatch",
+    "client": "Wrenwick Libraries",
+    "reference": "BR-236-15",
+    "workstream": "visitor access",
+    "brief": "Allow readers to return oversize books after the staffed desk closes.",
+    "deliverable": "after-hours return procedure",
+    "focus": "oversize book drop",
+    "consultants": [
+      "eleni.oram@maplefield.example",
+      "farah.rios@maplefield.example"
+    ],
+    "client_contacts": [
+      "eleni.glover@wrenwick.example",
+      "farah.hartley@wrenwick.example"
+    ],
+    "sites": [
+      "Mill Street Annex",
+      "Holloway Branch"
+    ]
+  },
+  {
+    "project_id": "N06",
+    "name": "Amber Captions",
+    "client": "Brindle Coast Theatres",
+    "reference": "BR-194-16",
+    "workstream": "visitor access",
+    "brief": "Adapt live captioning to small touring performances.",
+    "deliverable": "tour caption cuebook",
+    "focus": "supertitle cues",
+    "consultants": [
+      "cleo.ibarra@maplefield.example",
+      "dario.larsen@maplefield.example"
+    ],
+    "client_contacts": [
+      "eleni.ellis@brindlecoast.example",
+      "farah.finlay@brindlecoast.example"
+    ],
+    "sites": [
+      "Juniper Stage",
+      "Pier Studio"
+    ]
+  },
+  {
+    "project_id": "N07",
+    "name": "Velvet Interval",
+    "client": "Brindle Coast Theatres",
+    "reference": "BR-910-17",
+    "workstream": "records management",
+    "brief": "Reduce the queue for refreshments between acts.",
+    "deliverable": "interval counter layout",
+    "focus": "drinks collection queues",
+    "consultants": [
+      "dario.larsen@maplefield.example",
+      "eleni.oram@maplefield.example"
+    ],
+    "client_contacts": [
+      "farah.finlay@brindlecoast.example",
+      "gemma.glover@brindlecoast.example"
+    ],
+    "sites": [
+      "Pier Studio",
+      "Festival Hall"
+    ]
+  },
+  {
+    "project_id": "N08",
+    "name": "Prop Atlas",
+    "client": "Brindle Coast Theatres",
+    "reference": "BR-207-18",
+    "workstream": "service design",
+    "brief": "Share stage props between venues with traceable handovers.",
+    "deliverable": "prop loan register",
+    "focus": "prop trunks",
+    "consultants": [
+      "eleni.oram@maplefield.example",
+      "farah.rios@maplefield.example"
+    ],
+    "client_contacts": [
+      "gemma.glover@brindlecoast.example",
+      "hector.hartley@brindlecoast.example"
+    ],
+    "sites": [
+      "Festival Hall",
+      "Juniper Stage"
+    ]
+  },
+  {
+    "project_id": "N09",
+    "name": "Rear Circle",
+    "client": "Brindle Coast Theatres",
+    "reference": "BR-152-19",
+    "workstream": "scheduling",
+    "brief": "Make accessible companion seating visible during group booking.",
+    "deliverable": "companion seat release guide",
+    "focus": "paired auditorium seats",
+    "consultants": [
+      "farah.rios@maplefield.example",
+      "gemma.underhill@maplefield.example"
+    ],
+    "client_contacts": [
+      "hector.hartley@brindlecoast.example",
+      "iona.ibarra@brindlecoast.example"
+    ],
+    "sites": [
+      "Juniper Stage",
+      "Pier Studio"
+    ]
+  },
+  {
+    "project_id": "N10",
+    "name": "Footlight Freight",
+    "client": "Brindle Coast Theatres",
+    "reference": "BR-856-20",
+    "workstream": "field operations",
+    "brief": "Coordinate scenery movements between evening and morning shows.",
+    "deliverable": "scenery turnaround roster",
+    "focus": "set changeovers",
+    "consultants": [
+      "gemma.underhill@maplefield.example",
+      "hector.xu@maplefield.example"
+    ],
+    "client_contacts": [
+      "iona.ibarra@brindlecoast.example",
+      "jabari.jarvis@brindlecoast.example"
+    ],
+    "sites": [
+      "Pier Studio",
+      "Festival Hall"
+    ]
+  },
+  {
+    "project_id": "N11",
+    "name": "Bramble Arrow",
+    "client": "Sedgepath Trails",
+    "reference": "BR-975-21",
+    "workstream": "field operations",
+    "brief": "Improve trail navigation where volunteer paths meet service roads.",
+    "deliverable": "junction sign plan",
+    "focus": "fork markers",
+    "consultants": [
+      "eleni.oram@maplefield.example",
+      "farah.rios@maplefield.example"
+    ],
+    "client_contacts": [
+      "iona.glover@sedgepath.example",
+      "jabari.hartley@sedgepath.example"
+    ],
+    "sites": [
+      "Heron Gate",
+      "Beacon Loop"
+    ]
+  },
+  {
+    "project_id": "N12",
+    "name": "Moor Bench",
+    "client": "Sedgepath Trails",
+    "reference": "BR-276-22",
+    "workstream": "visitor access",
+    "brief": "Give volunteers a practical inspection routine for resting places.",
+    "deliverable": "bench inspection route",
+    "focus": "rest stop checks",
+    "consultants": [
+      "farah.rios@maplefield.example",
+      "gemma.underhill@maplefield.example"
+    ],
+    "client_contacts": [
+      "jabari.hartley@sedgepath.example",
+      "kira.ibarra@sedgepath.example"
+    ],
+    "sites": [
+      "Beacon Loop",
+      "Cairn Shelter"
+    ]
+  },
+  {
+    "project_id": "N13",
+    "name": "Reed Calendar",
+    "client": "Sedgepath Trails",
+    "reference": "BR-507-23",
+    "workstream": "scheduling",
+    "brief": "Schedule wetland walks around seasonal access restrictions.",
+    "deliverable": "guided walk timetable",
+    "focus": "marsh walk bookings",
+    "consultants": [
+      "gemma.underhill@maplefield.example",
+      "hector.xu@maplefield.example"
+    ],
+    "client_contacts": [
+      "kira.ibarra@sedgepath.example",
+      "leonie.jarvis@sedgepath.example"
+    ],
+    "sites": [
+      "Cairn Shelter",
+      "Heron Gate"
+    ]
+  },
+  {
+    "project_id": "N14",
+    "name": "Flask Stop",
+    "client": "Sedgepath Trails",
+    "reference": "BR-603-24",
+    "workstream": "service design",
+    "brief": "Trial refill stations for visitors on longer walking routes.",
+    "deliverable": "refill station map",
+    "focus": "drinking water points",
+    "consultants": [
+      "hector.xu@maplefield.example",
+      "iona.bellamy@maplefield.example"
+    ],
+    "client_contacts": [
+      "leonie.jarvis@sedgepath.example",
+      "mabel.kendall@sedgepath.example"
+    ],
+    "sites": [
+      "Heron Gate",
+      "Beacon Loop"
+    ]
+  },
+  {
+    "project_id": "N15",
+    "name": "Boot Brush",
+    "client": "Sedgepath Trails",
+    "reference": "BR-864-25",
+    "workstream": "field operations",
+    "brief": "Help walking groups clean muddy gear before moving between trails.",
+    "deliverable": "boot cleaning station layout",
+    "focus": "boot scrapers",
+    "consultants": [
+      "iona.bellamy@maplefield.example",
+      "jabari.ellis@maplefield.example"
+    ],
+    "client_contacts": [
+      "mabel.kendall@sedgepath.example",
+      "neel.larsen@sedgepath.example"
+    ],
+    "sites": [
+      "Beacon Loop",
+      "Cairn Shelter"
+    ]
+  },
+  {
+    "project_id": "N16",
+    "name": "Clay Clock",
+    "client": "Tarnwell Arts College",
+    "reference": "BR-841-26",
+    "workstream": "scheduling",
+    "brief": "Coordinate kiln time among ceramics classes and visiting artists.",
+    "deliverable": "kiln booking calendar",
+    "focus": "firing slots",
+    "consultants": [
+      "gemma.underhill@maplefield.example",
+      "hector.xu@maplefield.example"
+    ],
+    "client_contacts": [
+      "mabel.ibarra@tarnwell.example",
+      "neel.jarvis@tarnwell.example"
+    ],
+    "sites": [
+      "East Kiln",
+      "Mason Court"
+    ]
+  },
+  {
+    "project_id": "N17",
+    "name": "Loom Notes",
+    "client": "Tarnwell Arts College",
+    "reference": "BR-449-27",
+    "workstream": "records management",
+    "brief": "Record fabric settings so students can reproduce finished samples.",
+    "deliverable": "weaving sample catalogue",
+    "focus": "loom settings",
+    "consultants": [
+      "hector.xu@maplefield.example",
+      "iona.bellamy@maplefield.example"
+    ],
+    "client_contacts": [
+      "neel.jarvis@tarnwell.example",
+      "otis.kendall@tarnwell.example"
+    ],
+    "sites": [
+      "Mason Court",
+      "Linden Building"
+    ]
+  },
+  {
+    "project_id": "N18",
+    "name": "Pinboard Pass",
+    "client": "Tarnwell Arts College",
+    "reference": "BR-549-28",
+    "workstream": "records management",
+    "brief": "Streamline end-of-term portfolio display bookings.",
+    "deliverable": "critique wall allocation",
+    "focus": "portfolio wall space",
+    "consultants": [
+      "iona.bellamy@maplefield.example",
+      "jabari.ellis@maplefield.example"
+    ],
+    "client_contacts": [
+      "otis.kendall@tarnwell.example",
+      "priya.larsen@tarnwell.example"
+    ],
+    "sites": [
+      "Linden Building",
+      "East Kiln"
+    ]
+  },
+  {
+    "project_id": "N19",
+    "name": "Lens Crate",
+    "client": "Tarnwell Arts College",
+    "reference": "BR-308-29",
+    "workstream": "records management",
+    "brief": "Set up a reliable camera equipment handover for field classes.",
+    "deliverable": "camera checkout checklist",
+    "focus": "camera kit returns",
+    "consultants": [
+      "jabari.ellis@maplefield.example",
+      "kira.hartley@maplefield.example"
+    ],
+    "client_contacts": [
+      "priya.larsen@tarnwell.example",
+      "quentin.mercer@tarnwell.example"
+    ],
+    "sites": [
+      "East Kiln",
+      "Mason Court"
+    ]
+  },
+  {
+    "project_id": "N20",
+    "name": "Ink Basin",
+    "client": "Tarnwell Arts College",
+    "reference": "BR-397-30",
+    "workstream": "field operations",
+    "brief": "Improve sink access between back-to-back printmaking sessions.",
+    "deliverable": "print studio washdown roster",
+    "focus": "screen washout benches",
+    "consultants": [
+      "kira.hartley@maplefield.example",
+      "leonie.kendall@maplefield.example"
+    ],
+    "client_contacts": [
+      "quentin.mercer@tarnwell.example",
+      "rina.nordin@tarnwell.example"
+    ],
+    "sites": [
+      "Mason Court",
+      "Linden Building"
+    ]
+  },
+  {
+    "project_id": "N21",
+    "name": "Blue Pennon",
+    "client": "Aster Quay Ferries",
+    "reference": "BR-966-31",
+    "workstream": "visitor access",
+    "brief": "Make ferry boarding calls easier to follow from the waiting area.",
+    "deliverable": "boarding announcement script",
+    "focus": "passenger boarding calls",
+    "consultants": [
+      "iona.bellamy@maplefield.example",
+      "jabari.ellis@maplefield.example"
+    ],
+    "client_contacts": [
+      "quentin.kendall@asterquay.example",
+      "rina.larsen@asterquay.example"
+    ],
+    "sites": [
+      "Islet Pier",
+      "Crescent Terminal"
+    ]
+  },
+  {
+    "project_id": "N22",
+    "name": "Tide Pocket",
+    "client": "Aster Quay Ferries",
+    "reference": "BR-290-32",
+    "workstream": "service design",
+    "brief": "Align bicycle spaces on short crossings with peak-hour demand.",
+    "deliverable": "cycle deck booking guide",
+    "focus": "onboard cycle spaces",
+    "consultants": [
+      "jabari.ellis@maplefield.example",
+      "kira.hartley@maplefield.example"
+    ],
+    "client_contacts": [
+      "rina.larsen@asterquay.example",
+      "saskia.mercer@asterquay.example"
+    ],
+    "sites": [
+      "Crescent Terminal",
+      "West Landing"
+    ]
+  },
+  {
+    "project_id": "N23",
+    "name": "Berth Clock",
+    "client": "Aster Quay Ferries",
+    "reference": "BR-497-33",
+    "workstream": "scheduling",
+    "brief": "Make turnarounds more predictable at shared ferry berths.",
+    "deliverable": "berth handover schedule",
+    "focus": "mooring windows",
+    "consultants": [
+      "kira.hartley@maplefield.example",
+      "leonie.kendall@maplefield.example"
+    ],
+    "client_contacts": [
+      "saskia.mercer@asterquay.example",
+      "tariq.nordin@asterquay.example"
+    ],
+    "sites": [
+      "West Landing",
+      "Islet Pier"
+    ]
+  },
+  {
+    "project_id": "N24",
+    "name": "Canvas Ticket",
+    "client": "Aster Quay Ferries",
+    "reference": "BR-288-34",
+    "workstream": "records management",
+    "brief": "Simplify the group travel voucher exchange at ferry counters.",
+    "deliverable": "voucher reconciliation sheet",
+    "focus": "group crossing vouchers",
+    "consultants": [
+      "leonie.kendall@maplefield.example",
+      "mabel.nordin@maplefield.example"
+    ],
+    "client_contacts": [
+      "tariq.nordin@asterquay.example",
+      "una.oram@asterquay.example"
+    ],
+    "sites": [
+      "Islet Pier",
+      "Crescent Terminal"
+    ]
+  },
+  {
+    "project_id": "N25",
+    "name": "Cabin Chorus",
+    "client": "Aster Quay Ferries",
+    "reference": "BR-586-35",
+    "workstream": "visitor access",
+    "brief": "Adapt onboard information for passengers travelling with young children.",
+    "deliverable": "family information cards",
+    "focus": "family cabin notices",
+    "consultants": [
+      "mabel.nordin@maplefield.example",
+      "neel.quade@maplefield.example"
+    ],
+    "client_contacts": [
+      "una.oram@asterquay.example",
+      "vera.perry@asterquay.example"
+    ],
+    "sites": [
+      "Crescent Terminal",
+      "West Landing"
+    ]
+  },
+  {
+    "project_id": "N26",
+    "name": "Apron Alley",
+    "client": "Foxmere Markets",
+    "reference": "BR-792-36",
+    "workstream": "scheduling",
+    "brief": "Separate loading activity from stall setup at busy market entrances.",
+    "deliverable": "stallholder arrival plan",
+    "focus": "stall van slots",
+    "consultants": [
+      "kira.hartley@maplefield.example",
+      "leonie.kendall@maplefield.example"
+    ],
+    "client_contacts": [
+      "una.mercer@foxmere.example",
+      "vera.nordin@foxmere.example"
+    ],
+    "sites": [
+      "Orchard Arcade",
+      "Fairground Row"
+    ]
+  },
+  {
+    "project_id": "N27",
+    "name": "Lantern Price",
+    "client": "Foxmere Markets",
+    "reference": "BR-897-37",
+    "workstream": "service design",
+    "brief": "Improve the readability of reusable price signs at outdoor stalls.",
+    "deliverable": "reusable price sign pack",
+    "focus": "stall price boards",
+    "consultants": [
+      "leonie.kendall@maplefield.example",
+      "mabel.nordin@maplefield.example"
+    ],
+    "client_contacts": [
+      "vera.nordin@foxmere.example",
+      "willem.oram@foxmere.example"
+    ],
+    "sites": [
+      "Fairground Row",
+      "Barton Square"
+    ]
+  },
+  {
+    "project_id": "N28",
+    "name": "Peel Loop",
+    "client": "Foxmere Markets",
+    "reference": "BR-605-38",
+    "workstream": "field operations",
+    "brief": "Collect produce trimmings from independent market stalls.",
+    "deliverable": "market organics pickup rota",
+    "focus": "produce waste caddies",
+    "consultants": [
+      "mabel.nordin@maplefield.example",
+      "neel.quade@maplefield.example"
+    ],
+    "client_contacts": [
+      "willem.oram@foxmere.example",
+      "yasmin.perry@foxmere.example"
+    ],
+    "sites": [
+      "Barton Square",
+      "Orchard Arcade"
+    ]
+  },
+  {
+    "project_id": "N29",
+    "name": "Parcel Bell",
+    "client": "Foxmere Markets",
+    "reference": "BR-495-39",
+    "workstream": "service design",
+    "brief": "Introduce a pickup desk for orders placed before market day.",
+    "deliverable": "market order pickup list",
+    "focus": "prepaid stall orders",
+    "consultants": [
+      "neel.quade@maplefield.example",
+      "otis.turner@maplefield.example"
+    ],
+    "client_contacts": [
+      "yasmin.perry@foxmere.example",
+      "zora.quade@foxmere.example"
+    ],
+    "sites": [
+      "Orchard Arcade",
+      "Fairground Row"
+    ]
+  },
+  {
+    "project_id": "N30",
+    "name": "Canvas Lane",
+    "client": "Foxmere Markets",
+    "reference": "BR-680-40",
+    "workstream": "visitor access",
+    "brief": "Improve cover between stalls on rainy trading days.",
+    "deliverable": "wet-weather canopy plan",
+    "focus": "shared awning gaps",
+    "consultants": [
+      "otis.turner@maplefield.example",
+      "priya.weaver@maplefield.example"
+    ],
+    "client_contacts": [
+      "zora.quade@foxmere.example",
+      "anika.rios@foxmere.example"
+    ],
+    "sites": [
+      "Fairground Row",
+      "Barton Square"
+    ]
+  },
+  {
+    "project_id": "N31",
+    "name": "Pillow Post",
+    "client": "Coral Finch Hotels",
+    "reference": "BR-319-41",
+    "workstream": "scheduling",
+    "brief": "Align room servicing with guest requests for a later morning visit.",
+    "deliverable": "late-service room list",
+    "focus": "housekeeping visit times",
+    "consultants": [
+      "mabel.nordin@maplefield.example",
+      "neel.quade@maplefield.example"
+    ],
+    "client_contacts": [
+      "zora.oram@coralfinch.example",
+      "anika.perry@coralfinch.example"
+    ],
+    "sites": [
+      "Dune House",
+      "Meadow Lodge"
+    ]
+  },
+  {
+    "project_id": "N32",
+    "name": "Night Pantry",
+    "client": "Coral Finch Hotels",
+    "reference": "BR-170-42",
+    "workstream": "service design",
+    "brief": "Offer a short cold menu for guests returning after dinner service.",
+    "deliverable": "late arrival pantry menu",
+    "focus": "overnight meal trays",
+    "consultants": [
+      "neel.quade@maplefield.example",
+      "otis.turner@maplefield.example"
+    ],
+    "client_contacts": [
+      "anika.perry@coralfinch.example",
+      "bruno.quade@coralfinch.example"
+    ],
+    "sites": [
+      "Meadow Lodge",
+      "Rose Court"
+    ]
+  },
+  {
+    "project_id": "N33",
+    "name": "Suitcase Shelf",
+    "client": "Coral Finch Hotels",
+    "reference": "BR-339-43",
+    "workstream": "records management",
+    "brief": "Organise stored luggage for guests checking out before their trains.",
+    "deliverable": "luggage claim layout",
+    "focus": "left luggage tags",
+    "consultants": [
+      "otis.turner@maplefield.example",
+      "priya.weaver@maplefield.example"
+    ],
+    "client_contacts": [
+      "bruno.quade@coralfinch.example",
+      "cleo.rios@coralfinch.example"
+    ],
+    "sites": [
+      "Rose Court",
+      "Dune House"
+    ]
+  },
+  {
+    "project_id": "N34",
+    "name": "Garden Key",
+    "client": "Coral Finch Hotels",
+    "reference": "BR-213-44",
+    "workstream": "visitor access",
+    "brief": "Route guests to quiet outdoor spaces while weddings use the terrace.",
+    "deliverable": "garden access map",
+    "focus": "guest garden paths",
+    "consultants": [
+      "priya.weaver@maplefield.example",
+      "quentin.avery@maplefield.example"
+    ],
+    "client_contacts": [
+      "cleo.rios@coralfinch.example",
+      "dario.sato@coralfinch.example"
+    ],
+    "sites": [
+      "Dune House",
+      "Meadow Lodge"
+    ]
+  },
+  {
+    "project_id": "N35",
+    "name": "Linen Counter",
+    "client": "Coral Finch Hotels",
+    "reference": "BR-511-45",
+    "workstream": "field operations",
+    "brief": "Track reusable table linen between breakfasts and catered events.",
+    "deliverable": "banquet linen count sheet",
+    "focus": "event linen bundles",
+    "consultants": [
+      "quentin.avery@maplefield.example",
+      "rina.dorsey@maplefield.example"
+    ],
+    "client_contacts": [
+      "dario.sato@coralfinch.example",
+      "eleni.turner@coralfinch.example"
+    ],
+    "sites": [
+      "Meadow Lodge",
+      "Rose Court"
+    ]
+  },
+  {
+    "project_id": "N36",
+    "name": "Frame Courier",
+    "client": "Larchfold Heritage",
+    "reference": "BR-863-46",
+    "workstream": "field operations",
+    "brief": "Coordinate the packing and movement of framed works between small galleries.",
+    "deliverable": "framed works transit checklist",
+    "focus": "picture travel cases",
+    "consultants": [
+      "otis.turner@maplefield.example",
+      "priya.weaver@maplefield.example"
+    ],
+    "client_contacts": [
+      "dario.quade@larchfold.example",
+      "eleni.rios@larchfold.example"
+    ],
+    "sites": [
+      "Gable Gallery",
+      "Cedar Store"
+    ]
+  },
+  {
+    "project_id": "N37",
+    "name": "Label Lantern",
+    "client": "Larchfold Heritage",
+    "reference": "BR-971-47",
+    "workstream": "records management",
+    "brief": "Rewrite object labels for visitors reading in a second language.",
+    "deliverable": "plain-language label proofs",
+    "focus": "gallery object labels",
+    "consultants": [
+      "priya.weaver@maplefield.example",
+      "quentin.avery@maplefield.example"
+    ],
+    "client_contacts": [
+      "eleni.rios@larchfold.example",
+      "farah.sato@larchfold.example"
+    ],
+    "sites": [
+      "Cedar Store",
+      "Canal Museum"
+    ]
+  },
+  {
+    "project_id": "N38",
+    "name": "Map Drawer",
+    "client": "Larchfold Heritage",
+    "reference": "BR-897-48",
+    "workstream": "records management",
+    "brief": "Index fragile town plans so staff can retrieve the correct edition.",
+    "deliverable": "map drawer finding aid",
+    "focus": "rolled town plans",
+    "consultants": [
+      "quentin.avery@maplefield.example",
+      "rina.dorsey@maplefield.example"
+    ],
+    "client_contacts": [
+      "farah.sato@larchfold.example",
+      "gemma.turner@larchfold.example"
+    ],
+    "sites": [
+      "Canal Museum",
+      "Gable Gallery"
+    ]
+  },
+  {
+    "project_id": "N39",
+    "name": "Velour Rope",
+    "client": "Larchfold Heritage",
+    "reference": "BR-618-49",
+    "workstream": "visitor access",
+    "brief": "Adjust visitor circulation for busy weekend exhibitions.",
+    "deliverable": "weekend gallery route",
+    "focus": "exhibition queue turns",
+    "consultants": [
+      "rina.dorsey@maplefield.example",
+      "saskia.glover@maplefield.example"
+    ],
+    "client_contacts": [
+      "gemma.turner@larchfold.example",
+      "hector.underhill@larchfold.example"
+    ],
+    "sites": [
+      "Gable Gallery",
+      "Cedar Store"
+    ]
+  },
+  {
+    "project_id": "N40",
+    "name": "Clockwork Talk",
+    "client": "Larchfold Heritage",
+    "reference": "BR-254-50",
+    "workstream": "scheduling",
+    "brief": "Make short live demonstrations easier to book for visiting groups.",
+    "deliverable": "demonstration booking grid",
+    "focus": "gallery demonstration times",
+    "consultants": [
+      "saskia.glover@maplefield.example",
+      "tariq.jarvis@maplefield.example"
+    ],
+    "client_contacts": [
+      "hector.underhill@larchfold.example",
+      "iona.vale@larchfold.example"
+    ],
+    "sites": [
+      "Cedar Store",
+      "Canal Museum"
+    ]
+  },
+  {
+    "project_id": "N41",
+    "name": "Spoke Box",
+    "client": "Pennant Wheel Collective",
+    "reference": "BR-843-51",
+    "workstream": "field operations",
+    "brief": "Create standard spare-part packs for mobile bicycle repair stands.",
+    "deliverable": "mobile spares inventory",
+    "focus": "roadside repair kits",
+    "consultants": [
+      "quentin.avery@maplefield.example",
+      "rina.dorsey@maplefield.example"
+    ],
+    "client_contacts": [
+      "hector.sato@pennantwheel.example",
+      "iona.turner@pennantwheel.example"
+    ],
+    "sites": [
+      "Flint Workshop",
+      "Park Kiosk"
+    ]
+  },
+  {
+    "project_id": "N42",
+    "name": "Saddle Share",
+    "client": "Pennant Wheel Collective",
+    "reference": "BR-496-52",
+    "workstream": "field operations",
+    "brief": "Improve circulation of loan bicycles across neighbourhood hubs.",
+    "deliverable": "loan cycle transfer plan",
+    "focus": "shared bicycle returns",
+    "consultants": [
+      "rina.dorsey@maplefield.example",
+      "saskia.glover@maplefield.example"
+    ],
+    "client_contacts": [
+      "iona.turner@pennantwheel.example",
+      "jabari.underhill@pennantwheel.example"
+    ],
+    "sites": [
+      "Park Kiosk",
+      "Quarry Depot"
+    ]
+  },
+  {
+    "project_id": "N43",
+    "name": "Bell Button",
+    "client": "Pennant Wheel Collective",
+    "reference": "BR-458-53",
+    "workstream": "records management",
+    "brief": "Help new riders report simple faults at self-service kiosks.",
+    "deliverable": "rider fault report prompts",
+    "focus": "kiosk fault reports",
+    "consultants": [
+      "saskia.glover@maplefield.example",
+      "tariq.jarvis@maplefield.example"
+    ],
+    "client_contacts": [
+      "jabari.underhill@pennantwheel.example",
+      "kira.vale@pennantwheel.example"
+    ],
+    "sites": [
+      "Quarry Depot",
+      "Flint Workshop"
+    ]
+  },
+  {
+    "project_id": "N44",
+    "name": "Wheel School",
+    "client": "Pennant Wheel Collective",
+    "reference": "BR-258-54",
+    "workstream": "scheduling",
+    "brief": "Coordinate beginner riding sessions with different bike sizes.",
+    "deliverable": "beginner lesson roster",
+    "focus": "learner cycle fittings",
+    "consultants": [
+      "tariq.jarvis@maplefield.example",
+      "una.mercer@maplefield.example"
+    ],
+    "client_contacts": [
+      "kira.vale@pennantwheel.example",
+      "leonie.weaver@pennantwheel.example"
+    ],
+    "sites": [
+      "Flint Workshop",
+      "Park Kiosk"
+    ]
+  },
+  {
+    "project_id": "N45",
+    "name": "Lamp Line",
+    "client": "Pennant Wheel Collective",
+    "reference": "BR-326-55",
+    "workstream": "service design",
+    "brief": "Run evening visibility clinics at neighbourhood repair hubs.",
+    "deliverable": "evening light clinic schedule",
+    "focus": "cycle light checks",
+    "consultants": [
+      "una.mercer@maplefield.example",
+      "vera.perry@maplefield.example"
+    ],
+    "client_contacts": [
+      "leonie.weaver@pennantwheel.example",
+      "mabel.xu@pennantwheel.example"
+    ],
+    "sites": [
+      "Park Kiosk",
+      "Quarry Depot"
+    ]
+  },
+  {
+    "project_id": "N46",
+    "name": "Reed Shelf",
+    "client": "Marrowfen Music Trust",
+    "reference": "BR-741-56",
+    "workstream": "records management",
+    "brief": "Track instruments lent to school ensembles between terms.",
+    "deliverable": "school instrument loan ledger",
+    "focus": "woodwind case returns",
+    "consultants": [
+      "saskia.glover@maplefield.example",
+      "tariq.jarvis@maplefield.example"
+    ],
+    "client_contacts": [
+      "leonie.underhill@marrowfen.example",
+      "mabel.vale@marrowfen.example"
+    ],
+    "sites": [
+      "Ember Room",
+      "Hill Auditorium"
+    ]
+  },
+  {
+    "project_id": "N47",
+    "name": "Downbeat Door",
+    "client": "Marrowfen Music Trust",
+    "reference": "BR-624-57",
+    "workstream": "scheduling",
+    "brief": "Stagger rehearsal arrivals for ensembles sharing a narrow entrance.",
+    "deliverable": "ensemble arrival schedule",
+    "focus": "rehearsal door times",
+    "consultants": [
+      "tariq.jarvis@maplefield.example",
+      "una.mercer@maplefield.example"
+    ],
+    "client_contacts": [
+      "mabel.vale@marrowfen.example",
+      "neel.weaver@marrowfen.example"
+    ],
+    "sites": [
+      "Hill Auditorium",
+      "Maple Rehearsal Hall"
+    ]
+  },
+  {
+    "project_id": "N48",
+    "name": "Page Turn",
+    "client": "Marrowfen Music Trust",
+    "reference": "BR-700-58",
+    "workstream": "records management",
+    "brief": "Provide legible rehearsal parts for players reading from music stands.",
+    "deliverable": "enlarged score folder",
+    "focus": "large-print orchestra parts",
+    "consultants": [
+      "una.mercer@maplefield.example",
+      "vera.perry@maplefield.example"
+    ],
+    "client_contacts": [
+      "neel.weaver@marrowfen.example",
+      "otis.xu@marrowfen.example"
+    ],
+    "sites": [
+      "Maple Rehearsal Hall",
+      "Ember Room"
+    ]
+  },
+  {
+    "project_id": "N49",
+    "name": "Copper Podium",
+    "client": "Marrowfen Music Trust",
+    "reference": "BR-375-59",
+    "workstream": "field operations",
+    "brief": "Coordinate rostrum heights when rehearsal rooms change layout.",
+    "deliverable": "podium setup cards",
+    "focus": "conductor platform settings",
+    "consultants": [
+      "vera.perry@maplefield.example",
+      "anika.corbett@maplefield.example"
+    ],
+    "client_contacts": [
+      "otis.xu@marrowfen.example",
+      "priya.yates@marrowfen.example"
+    ],
+    "sites": [
+      "Ember Room",
+      "Hill Auditorium"
+    ]
+  },
+  {
+    "project_id": "N50",
+    "name": "Quiet Bow",
+    "client": "Marrowfen Music Trust",
+    "reference": "BR-156-60",
+    "workstream": "visitor access",
+    "brief": "Make short concerts accessible to audiences who need relaxed listening conditions.",
+    "deliverable": "relaxed concert running order",
+    "focus": "relaxed performance cues",
+    "consultants": [
+      "anika.corbett@maplefield.example",
+      "bruno.finlay@maplefield.example"
+    ],
+    "client_contacts": [
+      "priya.yates@marrowfen.example",
+      "quentin.avery@marrowfen.example"
+    ],
+    "sites": [
+      "Hill Auditorium",
+      "Maple Rehearsal Hall"
+    ]
+  }
+]
