@@ -2,6 +2,18 @@
 
 Five methods assign emails to one of 30 projects. All five were evaluated on the same 1,500 synthetic English test emails. [Shared dataset](data/)
 
+## Test results
+
+| Model | Top-1 accuracy ↑ | Log loss ↓ | Accuracy on assignments with confidence > 90% |
+| --- | ---: | ---: | ---: |
+| CatBoost | 94.20% | 0.1845 | 99.56% |
+| TF-IDF + logistic regression | 92.07% | 0.5028 | 100.00% |
+| Multilingual E5 + project signals | 89.13% | 0.4157 | 100.00% |
+| BGE reranker | 80.33% | 0.7229 | 96.64% |
+| E5 historical email retrieval | 68.73% | 1.2816 | 100.00% |
+
+## Methods
+
 | Model | How it identifies a project | Results |
 | --- | --- | --- |
 | **TF-IDF + logistic regression** | Learns which words, phrases and email participants are associated with each project. | [Metrics and charts](outputs/TFIDF/) |
