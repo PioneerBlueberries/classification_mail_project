@@ -1,0 +1,2 @@
+model,test_emails,correct_top1,correct_top3,accuracy,top3_accuracy,macro_precision,log_loss,macro_recall,macro_f1,shortlist_size,temperature,model_revision,uncalibrated_log_loss
+BGE shortlist reranker,1500,1205,1404,0.8033333333333333,0.936,0.8107161966230614,0.7228905447864231,0.7994507312959919,0.7970142437319103,5,0.5171551673127638,953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e,0.9104745948969896

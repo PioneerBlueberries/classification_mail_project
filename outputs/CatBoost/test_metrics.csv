@@ -1,0 +1,2 @@
+model,test_emails,correct_top1,correct_top3,accuracy,top3_accuracy,macro_precision,log_loss,macro_recall,macro_f1,selected_iteration,temperature,uncalibrated_log_loss
+CatBoost,1500,1413,1456,0.942,0.9706666666666667,0.9460405615055634,0.1844782168719364,0.9414170531251035,0.9411412970422859,140,0.6981410031674709,0.19133494896903497

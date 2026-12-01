@@ -1,0 +1,3 @@
+split,emails,shortlist_recall,retriever_accuracy,reranked_accuracy,corrected,introduced_errors,outside_shortlist
+Validation,1500,0.9806666666666667,0.9233333333333333,0.812,31,198,29
+Test,1500,0.9786666666666667,0.924,0.8033333333333333,25,206,32

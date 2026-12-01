@@ -1,0 +1,2 @@
+model,test_emails,correct_top1,correct_top3,accuracy,top3_accuracy,macro_precision,log_loss,macro_recall,macro_f1,neighbors,vote_temperature,pseudocount,temperature,model_revision,uncalibrated_log_loss
+E5 historical email retrieval,1500,1031,1261,0.6873333333333334,0.8406666666666667,0.6879762005669783,1.2816374797023857,0.6860858893501083,0.6793944275973771,20,0.05,0.01,1.1377647337474275,d128750597153bb5987e10b1c3493a34e5a4502a,1.2682798308579115
