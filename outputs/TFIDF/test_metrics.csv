@@ -1,0 +1,2 @@
+model,test_emails,selected_iteration,correct_top1,accuracy,correct_top3,top3_accuracy,log_loss,macro_precision,macro_recall,macro_f1
+TF-IDF + participants,1500,14,1381,0.9206666666666666,1442,0.9613333333333334,0.5027778952061125,0.9219602546955579,0.9219007881824625,0.9184618124183235

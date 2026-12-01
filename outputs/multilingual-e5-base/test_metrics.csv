@@ -1,0 +1,2 @@
+model,test_emails,selected_iteration,correct_top1,accuracy,correct_top3,top3_accuracy,log_loss,macro_precision,macro_recall,macro_f1
+E5 + project signals,1500,4,1337,0.8913333333333333,1421,0.9473333333333334,0.4157464617575771,0.8935239389890381,0.8958180611642679,0.8900329833202069
